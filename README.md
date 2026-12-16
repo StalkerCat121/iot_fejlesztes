@@ -1,7 +1,8 @@
 # ThermoGuard IoT – Intelligens Hőmérséklet-felügyelet és Szellőztetésvezérlés
 
 ## 1. A projekt rövid összefoglalása
-Nyári kánikulában a zárt terek (például kutyaház, kisállat-tartó helyiség vagy garázs) hőmérséklete gyorsan veszélyes szintre emelkedhet. A ThermoGuard IoT egy ESP32 mikrokontrollerre és Node-RED felületre épülő környezetfelügyeleti rendszer, amely folyamatosan méri a hőmérsékletet, hiszterézis-szabályozással automatikusan vezérli a hűtőventilátort, és valós idejű távfelügyeletet biztosít kisállattartók és otthoni felhasználók számára.
+Nyári kánikulában a zárt terek (például kutyaház, kisállat-tartó helyiség vagy garázs) hőmérséklete gyorsan veszélyes szintre emelkedhet. 
+Egy ESP32 mikrokontrollerre és Node-RED felületre épülő környezetfelügyeleti rendszer, amely folyamatosan méri a hőmérsékletet, hiszterézis-szabályozással automatikusan vezérli a hűtőventilátort, és valós idejű távfelügyeletet biztosít kisállattartók és otthoni felhasználók számára.
 
 ## 2. Csapattagok adatai (Csapatnév: Szégyentelenek)
 
