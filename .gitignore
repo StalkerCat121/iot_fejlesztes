@@ -1,0 +1,16 @@
+# Titkos és helyi konfigurációs fájlok
+.env
+secrets.h
+secrets.*
+config.local.json
+*.pem
+*.key
+
+# Build, IDE és futásidejű fájlok
+.pio/
+.vscode/
+.idea/
+node_modules/
+data/
+*.log
+.DS_Store
