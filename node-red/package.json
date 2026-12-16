@@ -1,0 +1,8 @@
+{
+  "name": "thermoguard-node-red",
+  "version": "1.0.0",
+  "description": "ThermoGuard IoT Node-RED Dashboard és MQTT vezérlés",
+  "dependencies": {
+    "node-red-dashboard": "^3.6.5"
+  }
+}
