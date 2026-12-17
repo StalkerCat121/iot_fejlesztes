@@ -1,0 +1,17 @@
+services:
+  node-red:
+    image: nodered/node-red:3.1.9
+    container_name: thermoguard-nodered
+    restart: unless-stopped
+    ports:
+      - "1880:1880"
+    environment:
+      - TZ=Europe/Budapest
+    volumes:
+      - node_red_data:/data
+      - ../node-red/flows.json:/data/flows.json
+    command: >
+      sh -c "npm install --prefix /data node-red-dashboard && npm start -- --userDir /data"
+
+volumes:
+  node_red_data:
